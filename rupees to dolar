@@ -1,0 +1,11 @@
+#include<stdio.h>
+int main()
+{
+int total_amount,usd;
+printf("enter total_amount");
+scanf("%d",&total_amount);
+usd=total_amount/83.0;
+printf("usd=%f",usd);
+
+return 0;
+}
